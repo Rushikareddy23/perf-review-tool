@@ -1,0 +1,13 @@
+# Go
+backend/backend
+*.exe
+
+# Node
+node_modules/
+dist/
+
+# Env
+.env
+.DS_Store
+.vscode/
+.idea/
